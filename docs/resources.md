@@ -9,7 +9,9 @@ The `awesome digital Tibetan` list. A collection of pointers to projects that pr
 - [University Wien: Resources for Kanjur & Tanjur Studies](https://www.istb.univie.ac.at/kanjur/rktsneu/sub/index.php). Etexts and pdfs with focus on Kangyur and Tengyur, good search, accessible URL-API.
 - [Github Esukhia](https://github.com/Esukhia) Collection of tools (phonetics, spelling, Python), corpora and parallel corpora.
 - [Github Tibetan NLP](https://github.com/tibetan-nlp) Meta-lists of Tibetan NLP projects, linguistic NLP datasets, Annotated corpora.
- 
+- [Online Tibetan Keyboard](https://kharagedition.com/tibetan-keyboard/): free browser-based
+  Tibetan Unicode keyboard using the Monlam Bod-yig layout; works on Mac, Windows and mobile,
+  no installation needed. 
 ## Development: Tibetan tools and software
 
 - [pyewts](https://github.com/OpenPecha/pyewts): Python library for Wylie-EWTS and [ACIP](https://github.com/OpenPecha/pyewts/blob/master/pyewts/ACIP.py) conversion.
