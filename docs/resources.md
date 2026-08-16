@@ -9,6 +9,7 @@ The `awesome digital Tibetan` list. A collection of pointers to projects that pr
 - [University Wien: Resources for Kanjur & Tanjur Studies](https://www.istb.univie.ac.at/kanjur/rktsneu/sub/index.php). Etexts and pdfs with focus on Kangyur and Tengyur, good search, accessible URL-API.
 - [Github Esukhia](https://github.com/Esukhia) Collection of tools (phonetics, spelling, Python), corpora and parallel corpora.
 - [Github Tibetan NLP](https://github.com/tibetan-nlp) Meta-lists of Tibetan NLP projects, linguistic NLP datasets, Annotated corpora.
+- [foxue.ai](https://www.foxue.ai) Open-source (Apache-2.0) multilingual Buddhist text research platform with paragraph-level citations across Pali, Chinese, Sanskrit, and Tibetan scriptures. Supports cross-tradition source verification.
  
 ## Development: Tibetan tools and software
 
